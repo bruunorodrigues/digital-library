@@ -151,7 +151,6 @@ A API valida:
 
 ## 📄 Licença
 
-
 Este projeto está sob a licença MIT. Sinta-se livre para usar, modificar e compartilhar.
 
 ---
@@ -159,3 +158,4 @@ Este projeto está sob a licença MIT. Sinta-se livre para usar, modificar e com
 ### LinkedIn
 
 🔗 Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/bruno-rodrigues-923a61155)
+
